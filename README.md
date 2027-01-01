@@ -17,6 +17,10 @@ Trace a change from a local process to a deployment. Start with the command guid
 
 Use Go 1.27.1 or later. From either service directory run `go test ./...` followed by `go run ./cmd/server`. Stop one service before starting the other on the same port. The workflows use path filters so each service builds independently.
 
+## Compare two deployment paths
+
+Follow the application from its tests to the deployment files in [Typeahead](https://github.com/vimalyad/typeahead/tree/main/deploy) or [StockPilot](https://github.com/vimalyad/stockpilot/tree/main/deploy). Compare the readiness checks and the services each application needs before it can accept traffic.
+
 ## Sources
 
-The foundational examples draw on my contributions to [devops-heros](https://github.com/vimalkryadav/devops-heros). Its original [license](LICENSE) is included.
+The foundational examples draw on my contributions to the devops-heros project. The [original MIT license and copyright notice](LICENSE) are included.
