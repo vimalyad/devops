@@ -1,0 +1,7 @@
+**/.env
+**/.tools/
+**/reports/
+**/result_file/
+*.tar
+*.pem
+*.key

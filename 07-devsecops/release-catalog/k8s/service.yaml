@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: release-catalog
+  namespace: release-catalog
+spec:
+  selector:
+    app: release-catalog
+  ports:
+    - port: 80
+      targetPort: http
