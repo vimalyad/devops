@@ -19,4 +19,4 @@ Use Go 1.27.1 or later. From either service directory run `go test ./...` follow
 
 ## Sources
 
-The foundational examples draw on my contributions to [devops-heros](https://github.com/vimalyad/devops-heros). Its original [license](LICENSE) is included. Screenshots and captured environment logs remain in their original locations.
+The foundational examples draw on my contributions to [devops-heros](https://github.com/vimalkryadav/devops-heros). Its original [license](LICENSE) is included.
